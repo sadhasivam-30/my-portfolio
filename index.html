@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SADHASIVAM S | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===== Navigation Bar ===== -->
+
+    <header class="navbar">
+
+        <div class="logo">S.</div>
+
+        <div class="mobile-nav-right">
+
+            <!-- Temporary profile placeholder -->
+            <div class="mobile-profile">S.</div>
+
+            <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation" aria-controls="nav-menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+        </div>
+
+        <nav id="nav-menu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+    <!-- ===== Home Section ===== -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="intro-label">WELCOME TO MY PORTFOLIO</p>
+
+            <h1 id="typed-name">SADHASIVAM S</h1>
+
+            <h2 id="hero-subtitle">CSE Student | AI & Machine Learning</h2>
+
+            <p class="description">
+                First-year B.Tech student at VIT Chennai,
+                exploring Artificial Intelligence, Machine Learning
+                and Robotics.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="hero-button primary-button">
+                    Explore My Work
+                </a>
+
+                <a href="#contact" class="hero-button secondary-button">
+                    Get In Touch
+                </a>
+
+            </div>
+
+        </div>
+        <div class="hero-visual">
+
+            <div class="tech-card">
+
+                <div class="tech-card-header">
+                    <span>TECH PROFILE</span>
+                    <span class="status-dot"></span>
+                </div>
+
+                <div class="tech-core">
+                    <span>S.</span>
+                </div>
+
+                <div class="tech-labels">
+
+                    <div class="tech-label">CSE STUDENT</div>
+
+                    <div class="tech-label">AI & ML</div>
+
+
+                </div>
+
+                <div class="tech-card-footer">
+                    <span>EXPLORING TECHNOLOGY</span>
+                    <span id="tech-year"></span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===== About Section ===== -->
+
+    <section id="about" class="about">
+
+        <p class="section-label">GET TO KNOW ME</p>
+
+        <h2>About Me</h2>
+
+        <p>
+            I'm a first-year B.Tech Computer Science student
+            specializing in Artificial Intelligence and
+            Machine Learning at VIT Chennai.
+        </p>
+
+        <p>
+            I'm particularly interested in Machine Learning,
+            Robotics and Intelligent Systems. I aspire to
+            explore how AI and hardware can work together
+            to build innovative technologies and solve
+            real-world problems.
+        </p>
+
+        <p>
+            Currently, I'm strengthening my programming
+            foundations and exploring these fields.
+        </p>
+
+        <div class="about-tags">
+
+            <span class="about-tag">AI & ML</span>
+
+            <span class="about-tag">ROBOTICS & AUTOMATION</span>
+
+            <span class="about-tag">INTELLIGENT SYSTEMS</span>
+
+        </div>
+
+    </section>
+
+    <!-- ===== Skills Section ===== -->
+
+    <section id="skills" class="skills">
+
+        <p class="section-label">WHAT I WORK WITH</p>
+
+        <h2>Technical Arsenal</h2>
+
+        <p class="skills-description">
+            Technologies and tools I'm learning and working with
+            as I build my foundation in Computer Science.
+        </p>
+
+        <div class="skills-container">
+
+            <!-- Python - Featured Skill -->
+            <div class="skill-card python-card">
+                <div class="skill-card-top">
+                    <span class="skill-number">01 / LANGUAGE</span>
+                    <span class="skill-icon">Py</span>
+                </div>
+
+                <h3>Python</h3>
+                <p class="skill-level">Working Knowledge</p>
+
+                <span class="skill-details">
+                    Programming • Data Structures • File Handling
+                </span>
+
+                <div class="skill-card-footer">
+                    <span>CORE PROGRAMMING</span>
+                    <span>01</span>
+                </div>
+            </div>
+
+            <!-- SQL -->
+            <div class="skill-card sql-card">
+                <div class="skill-card-top">
+                    <span class="skill-number">02 / DATABASE</span>
+                    <span class="skill-icon">SQL</span>
+                </div>
+
+                <h3>SQL</h3>
+                <p class="skill-level">Basic Knowledge</p>
+
+                <span class="skill-details">
+                    Database Fundamentals • Basic Queries
+                </span>
+            </div>
+
+            <!-- MATLAB -->
+            <div class="skill-card matlab-card">
+                <div class="skill-card-top">
+                    <span class="skill-number">03 / COMPUTING</span>
+                    <span class="skill-icon">∑</span>
+                </div>
+
+                <h3>MATLAB</h3>
+                <p class="skill-level">Working Knowledge</p>
+
+                <span class="skill-details">
+                    Mathematical Programming • Calculus
+                </span>
+            </div>
+
+            <!-- Git & GitHub -->
+            <div class="skill-card github-card">
+                <div class="skill-card-top">
+                    <span class="skill-number">04 / VERSION CONTROL</span>
+                    <span class="skill-icon">Git</span>
+                </div>
+
+                <h3>Git & GitHub</h3>
+                <p class="skill-level">Beginner</p>
+
+                <span class="skill-details">
+                    Repositories • Basic Version Control
+                </span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===== Projects Section ===== -->
+
+    <section id="projects" class="projects">
+
+        <p class="section-label">WHAT I'VE WORKED ON</p>
+
+        <h2>Selected Projects</h2>
+
+        <div class="projects-container">
+
+            <!-- Project 01: PRISM Engine -->
+
+            <div class="project-card" onclick="openProject('prism')" role="button" tabindex="0"
+                onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openProject('prism'); }">
+
+                <div class="project-number">01</div>
+
+                <div class="project-content">
+
+                    <p class="project-type">
+                        HACKATHON · TEAM PROJECT
+                    </p>
+
+                    <h3>PRISM Engine</h3>
+
+                    <p>
+                        An AI-assisted career guidance prototype
+                        designed to help students explore career
+                        paths based on interests, abilities and
+                        family feasibility.
+                    </p>
+
+                </div>
+
+                <div class="project-footer">
+
+                    <span class="project-status">
+                        COMPLETED · DATAQUEST 3.0
+                    </span>
+
+                    <span class="project-action">
+                        EXPLORE PROJECT ↗
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Project 02: Milk Quality Screening -->
+
+            <div class="project-card" onclick="openProject('milk')" role="button" tabindex="0"
+                onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openProject('milk'); }">
+
+                <div class="project-number">02</div>
+
+                <div class="project-content">
+
+                    <p class="project-type">
+                        ACADEMIC · MDP PROJECT
+                    </p>
+
+                    <h3>AI-Based Milk Quality Screening System</h3>
+
+                    <p>
+                        Developing a portable, multisensor and
+                        AI-assisted system for preliminary
+                        milk-quality screening.
+                    </p>
+
+                </div>
+
+                <div class="project-footer">
+
+                    <span class="project-status">
+                        ONGOING · 2026–2027
+                    </span>
+
+                    <span class="project-action">
+                        EXPLORE PROJECT ↗
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===== Project Details Popup ===== -->
+
+    <div class="project-modal" id="project-modal" role="dialog" aria-modal="true" aria-label="Project details">
+
+        <div class="project-modal-content">
+
+            <!-- Fixed Project Popup Header -->
+
+            <div class="project-modal-header">
+
+                <div class="modal-header-text">
+                    <span>PROJECT OVERVIEW</span>
+                    <small>PORTFOLIO · CASE STUDY</small>
+                </div>
+
+                <button class="modal-close" onclick="closeProject()" aria-label="Close project details">
+                    &times;
+                </button>
+
+            </div>
+            <div class="project-modal-body">
+                <!-- PRISM ENGINE DETAILS -->
+
+                <div class="project-details" id="prism-details">
+
+                    <p class="project-type">HACKATHON · TEAM PROJECT</p>
+
+                    <h2>PRISM Engine</h2>
+
+                    <p class="modal-intro">
+                        A personalized AI-assisted career guidance platform
+                        that helps students explore career pathways by
+                        connecting their interests, abilities and family
+                        financial feasibility.
+                    </p>
+
+                    <div class="modal-divider"></div>
+
+                    <!-- Project Highlights -->
+
+                    <h3>Project Highlights</h3>
+
+                    <div class="prism-stats">
+
+                        <div class="prism-stat">
+                            <strong>08</strong>
+                            <span>Assessment Factors</span>
+                        </div>
+
+                        <div class="prism-stat">
+                            <strong>24 HRS</strong>
+                            <span>Hackathon Duration</span>
+                        </div>
+
+                        <div class="prism-stat">
+                            <strong>AI</strong>
+                            <span>Assisted Guidance</span>
+                        </div>
+
+                    </div>
+
+                    <!-- Problem -->
+
+                    <h3>The Problem</h3>
+
+                    <p>
+                        Students often struggle to identify career paths
+                        that match their abilities and interests while
+                        also considering family expectations and financial
+                        limitations.
+                    </p>
+
+                    <p>
+                        PRISM aims to bring these considerations together
+                        instead of treating career selection as a decision
+                        based only on academic performance or personal
+                        interests.
+                    </p>
+
+                    <!-- Solution -->
+
+                    <h3>Our Approach</h3>
+
+                    <p>
+                        The platform evaluates students across eight
+                        assessment factors:
+                    </p>
+
+                    <ul>
+                        <li>Mathematics and logical reasoning</li>
+                        <li>Technical interest and creative problem-solving</li>
+                        <li>Communication and leadership</li>
+                        <li>Career interests and family feasibility</li>
+                    </ul>
+
+                    <p>
+                        These responses are used to generate personalized
+                        profiles and career guidance through machine-learning
+                        predictions and an AI Guide.
+                    </p>
+
+                    <!-- Workflow -->
+
+                    <h3>How It Works</h3>
+
+                    <div class="prism-workflow">
+
+                        <div class="workflow-step">
+                            <span>01</span>
+                            <strong>Assessment</strong>
+                            <small>Student responses</small>
+                        </div>
+
+                        <div class="workflow-step">
+                            <span>02</span>
+                            <strong>Analysis</strong>
+                            <small>Profile evaluation</small>
+                        </div>
+
+                        <div class="workflow-step">
+                            <span>03</span>
+                            <strong>Prediction</strong>
+                            <small>Career pathways</small>
+                        </div>
+
+                        <div class="workflow-step">
+                            <span>04</span>
+                            <strong>Results</strong>
+                            <small>Personalized profile</small>
+                        </div>
+
+                    </div>
+
+                    <!-- Key Features -->
+
+                    <h3>Key Features</h3>
+
+                    <ul>
+                        <li>Multi-factor student assessment</li>
+                        <li>Financial Constraint Solver</li>
+                        <li>Parent-Student Conflict Index</li>
+                        <li>AI Guide for career explanations and guidance</li>
+                        <li>Applicant profiles and downloadable results</li>
+                        <li>Responsive user interface</li>
+                    </ul>
+
+                    <!-- My Contribution -->
+
+                    <h3>My Contribution</h3>
+
+                    <p>
+                        I contributed to the collaborative, AI-assisted
+                        development process through:
+                    </p>
+
+                    <ul>
+                        <li>Prompt engineering and guiding AI-assisted development</li>
+                        <li>Feature planning and refining project requirements</li>
+                        <li>UI/UX direction and user workflow improvements</li>
+                        <li>Identifying errors and helping improve the prototype</li>
+                    </ul>
+
+                    <!-- Technologies -->
+
+                    <h3>Technologies & Tools</h3>
+
+                    <div class="prism-tech-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Python</span>
+                        <span>API-based Services</span>
+                    </div>
+
+                    <!-- Project Information -->
+
+                    <h3>Project Information</h3>
+
+                    <p>
+                        Developed collaboratively during DataQuest 3.0,
+                        a 24-hour hackathon at VIT Chennai.
+                    </p>
+
+                    <div class="modal-links">
+
+                        <a href="https://github.com/sadhasivam-30/PRISM-ENGINE" target="_blank"
+                            rel="noopener noreferrer">
+                            GitHub Repository ↗
+                        </a>
+
+                        <a href="https://prism-engine-isxb.onrender.com/" target="_blank" rel="noopener noreferrer">
+                            Live Demo ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- MILK QUALITY PROJECT DETAILS -->
+
+                <div class="project-details" id="milk-details">
+
+                    <p class="project-type">ACADEMIC · MULTIDISCIPLINARY PROJECT</p>
+
+                    <h2>AI-Based Milk Quality Screening System</h2>
+
+                    <p class="modal-intro">
+                        An ongoing multidisciplinary project at VIT Chennai
+                        focused on developing a portable, multisensor and
+                        AI-assisted system for preliminary milk-quality screening.
+                    </p>
+
+                    <div class="modal-divider"></div>
+
+                    <!-- Project Highlights -->
+
+                    <h3>Project Overview</h3>
+
+                    <p>
+                        Milk quality can vary due to storage conditions,
+                        dilution and spoilage. Conventional testing methods
+                        may require laboratory facilities, specialised
+                        equipment and trained personnel.
+                    </p>
+
+                    <p>
+                        Our project aims to explore how multiple sensors
+                        and machine learning can work together to provide
+                        accessible preliminary milk-quality screening.
+                    </p>
+
+                    <!-- System Architecture -->
+
+                    <h3>Proposed System Architecture</h3>
+
+                    <div class="milk-workflow">
+
+                        <div class="milk-step">
+                            <span>01</span>
+                            <strong>Milk Sample</strong>
+                            <small>Fresh / Stored / Diluted / Spoiled</small>
+                        </div>
+
+                        <div class="milk-connector">↓</div>
+
+                        <div class="milk-step">
+                            <span>02</span>
+                            <strong>Sensor Array</strong>
+                            <small>pH · Temperature · Conductivity · Turbidity</small>
+                        </div>
+
+                        <div class="milk-connector">↓</div>
+
+                        <div class="milk-step">
+                            <span>03</span>
+                            <strong>ESP32</strong>
+                            <small>Sensor data acquisition</small>
+                        </div>
+
+                        <div class="milk-connector">↓</div>
+
+                        <div class="milk-step">
+                            <span>04</span>
+                            <strong>Machine Learning</strong>
+                            <small>Pattern recognition and classification</small>
+                        </div>
+
+                        <div class="milk-connector">↓</div>
+
+                        <div class="milk-step">
+                            <span>05</span>
+                            <strong>Dashboard</strong>
+                            <small>Preliminary screening results</small>
+                        </div>
+
+                    </div>
+
+                    <!-- Sensors -->
+
+                    <h3>Sensor Technologies</h3>
+
+                    <div class="milk-sensors">
+
+                        <div class="milk-sensor">
+                            <strong>pH</strong>
+                            <span>Acidity measurement</span>
+                        </div>
+
+                        <div class="milk-sensor">
+                            <strong>TEMP</strong>
+                            <span>Temperature monitoring</span>
+                        </div>
+
+                        <div class="milk-sensor">
+                            <strong>EC</strong>
+                            <span>Conductivity measurement</span>
+                        </div>
+
+                        <div class="milk-sensor">
+                            <strong>NTU</strong>
+                            <span>Turbidity measurement</span>
+                        </div>
+
+                    </div>
+
+                    <!-- Project Scope -->
+
+                    <h3>Project Objectives</h3>
+
+                    <ul>
+                        <li>Collect measurements using multiple sensors.</li>
+                        <li>Develop a dataset using controlled milk samples.</li>
+                        <li>Explore machine-learning-based quality classification.</li>
+                        <li>Integrate sensor data, AI predictions and a dashboard.</li>
+                        <li>Validate preliminary screening results against reference testing.</li>
+                    </ul>
+
+                    <!-- Current Progress -->
+
+                    <h3>Current Progress</h3>
+
+                    <div class="milk-progress">
+
+                        <div class="progress-status">
+                            <span class="progress-dot"></span>
+                            <strong>Preliminary work demonstrated</strong>
+                        </div>
+
+                        <ul>
+                            <li>Problem identification and requirements analysis</li>
+                            <li>Literature survey and concept formulation</li>
+                            <li>Preliminary project planning</li>
+                            <li>Basic ESP32 hardware and sensor interfacing demonstration</li>
+                        </ul>
+
+                        <div class="progress-status pending-status">
+                            <span class="progress-dot"></span>
+                            <strong>Work still pending</strong>
+                        </div>
+
+                        <ul>
+                            <li>Sensor calibration and controlled sample testing</li>
+                            <li>Dataset collection and preparation</li>
+                            <li>Machine-learning model development and evaluation</li>
+                            <li>Dashboard and complete system integration</li>
+                            <li>System validation</li>
+                        </ul>
+
+                    </div>
+
+                    <!-- My Role -->
+
+                    <h3>My Role — Planned Responsibilities</h3>
+
+                    <p>
+                        <strong>AI Integration & Deployment</strong>
+                    </p>
+
+                    <p>
+                        My planned contribution focuses on connecting the
+                        machine-learning model with the software and sensor
+                        pipeline as the project progresses.
+                    </p>
+
+                    <ul>
+                        <li>AI model and software integration</li>
+                        <li>Real-time prediction implementation</li>
+                        <li>Model deployment and optimisation</li>
+                        <li>Exploring advanced AI features</li>
+                    </ul>
+
+                    <p class="modal-note">
+                        These responsibilities are planned for future
+                        development and have not yet been completed.
+                    </p>
+
+                    <!-- Project Information -->
+
+                    <h3>Project Information</h3>
+
+                    <div class="milk-info">
+
+                        <p><strong>Institution:</strong> VIT Chennai</p>
+
+                        <p><strong>Project Type:</strong> Multidisciplinary Project (MDP)</p>
+
+                        <p><strong>Duration:</strong> September 2026 – August 2027</p>
+
+                        <p><strong>Status:</strong> Ongoing</p>
+
+                    </div>
+
+                    <p class="modal-note">
+                        This system is intended for preliminary screening
+                        and is not a replacement for certified laboratory testing.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ===== Contact Section ===== -->
+
+    <section id="contact" class="contact">
+
+        <p class="section-label">HAVE A PROJECT IN MIND?</p>
+
+        <h2>Let's Connect<span>.</span></h2>
+
+        <p class="contact-description">
+            I'm always interested in exploring new technologies,
+            learning from others and collaborating on meaningful
+            projects. Feel free to reach out!
+        </p>
+
+        <div class="contact-links">
+
+
+            <!-- Email -->
+
+            <div class="email-contact-item">
+
+                <button class="contact-card" onclick="showEmail()">
+
+                    <div class="contact-card-top">
+                        <span class="contact-icon">@</span>
+                        <span class="contact-arrow">↗</span>
+                    </div>
+
+                    <h3>Email</h3>
+                    <p>Drop me a message</p>
+                    <span class="contact-card-label">GET IN TOUCH</span>
+
+                </button>
+
+                <!-- Email Panel -->
+
+                <div id="email-panel" class="email-panel">
+
+                    <span id="email-address">
+                        sadhasivamsathiyamurugan@gmail.com
+                    </span>
+
+                    <button id="copy-button" onclick="copyEmail()">
+                        Copy
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- LinkedIn -->
+
+            <a class="contact-card" href="https://www.linkedin.com/in/sadhasivam-dhas/" target="_blank"
+                rel="noopener noreferrer">
+
+                <div class="contact-card-top">
+                    <span class="contact-icon">in</span>
+                    <span class="contact-arrow">↗</span>
+                </div>
+
+                <h3>LinkedIn</h3>
+
+                <p>Let's connect professionally</p>
+
+                <span class="contact-card-label">CONNECT WITH ME</span>
+
+            </a>
+
+
+            <!-- GitHub -->
+
+            <a class="contact-card" href="https://github.com/sadhasivam-30" target="_blank" rel="noopener noreferrer">
+
+                <div class="contact-card-top">
+                    <span class="contact-icon">GH</span>
+                    <span class="contact-arrow">↗</span>
+                </div>
+
+                <h3>GitHub</h3>
+
+                <p>Explore my projects and code</p>
+
+                <span class="contact-card-label">VIEW MY WORK</span>
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ===== Footer Section ===== -->
+
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <div class="footer-logo">S.</div>
+
+                <h3>SADHASIVAM S</h3>
+
+                <p>
+                    Building, Learning and Exploring
+                    the possibilities of AI and Technology.
+                </p>
+
+            </div>
+
+            <div class="footer-navigation">
+
+                <p class="footer-heading">EXPLORE</p>
+
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+            <div class="footer-social">
+
+                <p class="footer-heading">CONNECT</p>
+
+                <a href="https://github.com/sadhasivam-30" target="_blank" rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
+
+                <a href="https://www.linkedin.com/in/sadhasivam-dhas/" target="_blank" rel="noopener noreferrer">
+                    LinkedIn ↗
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p class="copyright">
+                © <span id="current-year"></span> SADHASIVAM S.
+                All Rights Reserved.
+            </p>
+
+            <a href="#home" class="back-to-top">
+                BACK TO TOP ↑
+            </a>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
